@@ -15,7 +15,7 @@
             "id": 68468109,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T17:09:34Z",
+            "last_commit": "2026-11-28T09:53:34Z",
             "open_issues": 31,
             "owner": "skovhus",
             "repo": "jest-codemods",
@@ -2791,7 +2791,7 @@
                 "id": 159849469,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:45:14Z",
+                "last_commit": "2026-11-28T21:53:18Z",
                 "open_issues": 0,
                 "owner": "coderaiser",
                 "repo": "putout",
@@ -2892,11 +2892,11 @@
                 "id": 23083156,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-27T20:15:30Z",
-                "open_issues": 1508,
+                "last_commit": "2026-11-28T15:13:30Z",
+                "open_issues": 1513,
                 "owner": "mui",
                 "repo": "material-ui",
-                "stars": 99409,
+                "stars": 99410,
                 "topics": [
                   "design-system",
                   "material-design",
@@ -4040,7 +4040,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:58:43.285Z",
+    "last_updated": "2026-11-28T21:53:47.654Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of codemods for various languages, libraries and frameworks",

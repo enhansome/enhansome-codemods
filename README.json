@@ -2791,7 +2791,7 @@
                 "id": 159849469,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T21:53:18Z",
+                "last_commit": "2026-11-29T19:49:26Z",
                 "open_issues": 0,
                 "owner": "coderaiser",
                 "repo": "putout",
@@ -2892,11 +2892,11 @@
                 "id": 23083156,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T15:13:30Z",
-                "open_issues": 1513,
+                "last_commit": "2026-11-29T12:19:56Z",
+                "open_issues": 1514,
                 "owner": "mui",
                 "repo": "material-ui",
-                "stars": 99410,
+                "stars": 99424,
                 "topics": [
                   "design-system",
                   "material-design",
@@ -3293,7 +3293,7 @@
             "id": 261884067,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T06:38:21Z",
+            "last_commit": "2026-11-29T04:34:35Z",
             "open_issues": 7,
             "owner": "browniebroke",
             "repo": "django-codemod",
@@ -4040,7 +4040,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:53:47.654Z",
+    "last_updated": "2026-11-29T21:56:28.437Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome list of codemods for various languages, libraries and frameworks",
